@@ -4,67 +4,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Administración - Mi Tienda</title>
+  <title>Administración | COMPUMATIC</title>
+
   <link rel="stylesheet" href="styles.css">
+
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="config.js"></script>
   <script src="admin.js" defer></script>
 </head>
+
 <body>
 
 <header class="header">
-  <h1>ADMINISTRACIÓN</h1>
-  <a href="index.html">Ver tienda</a>
+  <div class="header-contenido">
+    <a href="index.html" class="logo">
+      <span class="logo-icono">C</span>
+      <span>COMPUMATIC<span class="logo-punto">.</span></span>
+    </a>
+    <a href="index.html" class="btn-header">Ver tienda</a>
+  </div>
 </header>
 
-<div class="panel" id="login">
-  <h2>Iniciar sesión</h2>
+<main class="panel" id="login">
+  <h2>Acceso al administrador</h2>
+  <p>Ingresa tus credenciales para administrar tu tienda.</p>
 
-  <label>Correo electrónico</label>
-  <input type="email" id="correo" placeholder="Tu correo">
+  <label for="correo">Correo electrónico</label>
+  <input type="email" id="correo" placeholder="Tu correo" required>
 
-  <label>Contraseña</label>
-  <input type="password" id="password" placeholder="Tu contraseña">
+  <label for="password">Contraseña</label>
+  <input type="password" id="password" placeholder="Tu contraseña" required>
 
-  <button onclick="iniciarSesion()">Entrar</button>
-
+  <button type="button" onclick="iniciarSesion()">Entrar</button>
   <p id="mensaje"></p>
-</div>
+</main>
 
-<div class="panel" id="administracion" hidden>
+<main class="panel" id="administracion" hidden>
 
   <h2>Agregar producto</h2>
+  <p>Completa los datos y selecciona hasta 6 fotografías.</p>
 
   <form id="formProducto">
 
-    <label>Nombre del producto</label>
-    <input type="text" id="nombre" required>
+    <label for="nombre">Nombre del producto</label>
+    <input type="text" id="nombre" placeholder="Ej. Laptop Lenovo" required>
 
-    <label>Precio en pesos mexicanos</label>
-    <input type="number" id="precio" step="0.01" min="0" required>
+    <label for="precio">Precio en pesos mexicanos</label>
+    <input type="number" id="precio" step="0.01" min="0" placeholder="Ej. 5500" required>
 
-    <label>Descripción</label>
-    <textarea id="descripcion" required></textarea>
+    <label for="descripcion">Descripción</label>
+    <textarea id="descripcion" rows="4" placeholder="Describe el producto..." required></textarea>
 
-    <label>Categoría</label>
-    <input type="text" id="categoria" placeholder="Ej. Tecnología">
+    <label for="categoria">Categoría</label>
+    <input type="text" id="categoria" placeholder="Ej. Computación">
 
-    <label>Fotografía</label>
-    <input type="file" id="imagen" accept="image/*" required>
+    <label for="imagenes">Fotografías del producto</label>
+    <input
+      type="file"
+      id="imagenes"
+      accept="image/*"
+      multiple
+      required
+    >
 
-    <button type="submit">Guardar producto</button>
+    <p class="ayuda-imagenes">
+      Puedes seleccionar hasta 6 imágenes. Máximo 5 MB por fotografía.
+    </p>
+
+    <div id="vistaPreviaImagenes" class="vista-previa-imagenes"></div>
+
+    <button type="submit" id="guardarProducto">Guardar producto</button>
 
   </form>
 
-  <hr style="margin:25px 0">
+  <hr style="margin:30px 0; border-color:rgba(255,255,255,.12)">
 
   <h2>Mis productos</h2>
+  <div id="listaProductos">Cargando productos...</div>
 
-  <div id="listaProductos"></div>
+  <button type="button" onclick="cerrarSesion()">Cerrar sesión</button>
 
-  <button onclick="cerrarSesion()">Cerrar sesión</button>
-
-</div>
+</main>
 
 </body>
 </html>
+

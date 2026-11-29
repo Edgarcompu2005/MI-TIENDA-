@@ -4,37 +4,150 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi Tienda Online</title>
+
+  <meta name="description" content="COMPUMATIC: tu tienda de tecnología, computación y accesorios. Encuentra excelentes productos a buenos precios.">
+
+  <title>COMPUMATIC | Tienda de Tecnología</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
+
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="config.js"></script>
   <script src="app.js" defer></script>
 </head>
+
 <body>
 
-<header class="header">
-  <h1>MI TIENDA</h1>
-  <a href="#productos">Productos</a>
-</header>
+  <header class="header">
+    <div class="header-contenido">
+      <a href="#" class="logo">
+        <span class="logo-icono">C</span>
+        <span>COMPUMATIC<span class="logo-punto">.</span></span>
+      </a>
 
-<section class="hero">
-  <h2>Bienvenido a nuestra tienda</h2>
-  <p>Encuentra los mejores productos a excelentes precios.</p>
-  <a href="#productos" class="btn">Ver productos</a>
-</section>
+      <nav class="navegacion">
+        <a href="#">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+      </nav>
 
-<main class="container" id="productos">
-  <h2>Nuestros productos</h2>
-  <div id="catalogo" class="productos">
-    Cargando productos...
-  </div>
-</main>
+      <a href="#productos" class="btn-header">Explorar tienda</a>
+    </div>
+  </header>
 
-<footer>
-  <p>© 2026 Mi Tienda Online</p>
-  <p>Todos los derechos reservados.</p>
-  <a href="admin.html">Administración</a>
-</footer>
+  <section class="hero">
+    <div class="hero-contenido">
+      <span class="etiqueta-hero">TECNOLOGÍA A TU ALCANCE</span>
+
+      <h1>Todo lo que necesitas<br>
+        en <span>tecnología.</span>
+      </h1>
+
+      <p>
+        Descubre productos de computación, accesorios y tecnología
+        con excelentes precios y atención personalizada.
+      </p>
+
+      <div class="hero-botones">
+        <a href="#productos" class="btn">Ver productos <span>→</span></a>
+      </div>
+
+      <div class="hero-beneficios">
+        <div>
+          <strong>100%</strong>
+          <span>Atención personalizada</span>
+        </div>
+        <div>
+          <strong>Calidad</strong>
+          <span>Productos seleccionados</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-circulo">
+        <div class="hero-computadora">💻</div>
+        <span class="flotante flotante-uno">⚡ Tecnología</span>
+        <span class="flotante flotante-dos">COMPUMATIC</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="ventajas">
+    <div class="ventaja">
+      <span>🚀</span>
+      <div>
+        <strong>Compra sencilla</strong>
+        <p>Encuentra lo que buscas fácilmente.</p>
+      </div>
+    </div>
+
+    <div class="ventaja">
+      <span>💬</span>
+      <div>
+        <strong>Atención directa</strong>
+        <p>Resolvemos tus dudas por WhatsApp.</p>
+      </div>
+    </div>
+
+    <div class="ventaja">
+      <span>💻</span>
+      <div>
+        <strong>Productos tecnológicos</strong>
+        <p>Opciones para tu equipo y accesorios.</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="container" id="productos">
+    <div class="titulo-seccion">
+      <div>
+        <span class="subtitulo">NUESTRO CATÁLOGO</span>
+        <h2>Explora nuestros productos<span>.</span></h2>
+        <p>Encuentra tecnología para tu día a día.</p>
+      </div>
+    </div>
+
+    <div id="catalogo" class="productos">
+      Cargando productos...
+    </div>
+  </main>
+
+  <section class="nosotros" id="nosotros">
+    <span class="subtitulo">SOBRE NOSOTROS</span>
+    <h2>Bienvenido a <span>COMPUMATIC</span></h2>
+    <p>
+      Somos una tienda enfocada en acercarte productos de tecnología
+      y computación. Nuestro objetivo es ofrecerte una experiencia
+      de compra sencilla, confiable y accesible.
+    </p>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-contenido">
+      <a href="#" class="logo">
+        <span class="logo-icono">C</span>
+        <span>COMPUMATIC<span class="logo-punto">.</span></span>
+      </a>
+
+      <p>Tu tecnología, a tu alcance.</p>
+
+      <div class="footer-enlaces">
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="admin.html">Administración</a>
+      </div>
+    </div>
+
+    <div class="footer-final">
+      <p>© 2026 COMPUMATIC. Todos los derechos reservados.</p>
+    </div>
+  </footer>
 
 </body>
 </html>
+
