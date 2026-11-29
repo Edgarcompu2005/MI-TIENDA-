@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administración - Mi Tienda</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="admin.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+  <h1>ADMINISTRACIÓN</h1>
+  <a href="index.html">Ver tienda</a>
+</header>
+
+<div class="panel" id="login">
+  <h2>Iniciar sesión</h2>
+
+  <label>Correo electrónico</label>
+  <input type="email" id="correo" placeholder="Tu correo">
+
+  <label>Contraseña</label>
+  <input type="password" id="password" placeholder="Tu contraseña">
+
+  <button onclick="iniciarSesion()">Entrar</button>
+
+  <p id="mensaje"></p>
+</div>
+
+<div class="panel" id="administracion" hidden>
+
+  <h2>Agregar producto</h2>
+
+  <form id="formProducto">
+
+    <label>Nombre del producto</label>
+    <input type="text" id="nombre" required>
+
+    <label>Precio en pesos mexicanos</label>
+    <input type="number" id="precio" step="0.01" min="0" required>
+
+    <label>Descripción</label>
+    <textarea id="descripcion" required></textarea>
+
+    <label>Categoría</label>
+    <input type="text" id="categoria" placeholder="Ej. Tecnología">
+
+    <label>Fotografía</label>
+    <input type="file" id="imagen" accept="image/*" required>
+
+    <button type="submit">Guardar producto</button>
+
+  </form>
+
+  <hr style="margin:25px 0">
+
+  <h2>Mis productos</h2>
+
+  <div id="listaProductos"></div>
+
+  <button onclick="cerrarSesion()">Cerrar sesión</button>
+
+</div>
+
+</body>
+</html>
